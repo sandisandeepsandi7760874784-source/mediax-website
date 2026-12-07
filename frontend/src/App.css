@@ -1,0 +1,162 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090b16;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+}
+
+.logo {
+  font-size: 30px;
+}
+
+.logo span {
+  color: #8b5cf6;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #c5c5d5;
+  text-decoration: none;
+}
+
+.nav-button,
+.url-box button {
+  background: #8155f5;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px 90px;
+}
+
+.tag {
+  color: #a78bfa;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: 65px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #9670ff;
+}
+
+.hero > p {
+  color: #aaaabd;
+  margin: 25px auto;
+  line-height: 1.7;
+}
+
+.url-box {
+  display: flex;
+  max-width: 700px;
+  margin: 35px auto;
+  padding: 8px;
+  background: #171a2b;
+  border: 1px solid #37344f;
+  border-radius: 12px;
+  gap: 10px;
+}
+
+.url-box input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 12px;
+}
+
+.supported {
+  font-size: 13px;
+}
+
+.features {
+  text-align: center;
+  padding: 65px 8%;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #15182a;
+  padding: 35px 20px;
+  border: 1px solid #292c43;
+  border-radius: 15px;
+}
+
+.card h3 {
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #aaaabd;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #111426;
+  color: #aaaabd;
+  line-height: 2;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .url-box {
+    flex-direction: column;
+  }
+}
